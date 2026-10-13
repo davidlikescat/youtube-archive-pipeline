@@ -120,3 +120,7 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.youtube-pipeline.dis
 - Claude CLI + `--dangerously-skip-permissions` (Notion MCP 활용)
 - SQLite (WAL mode, 큐 관리)
 - macOS launchd (서비스 관리)
+
+## Build log
+
+- [개발기 (Korean): 유튜브 노션 자동 저장 봇 — 233일 운영기](https://aicoder-lab.blogspot.com/2026/06/claude-cli-mcp-discord-233.html)
